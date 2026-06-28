@@ -1,0 +1,6 @@
+node_modules/
+dist/
+*.vsix
+
+# Test model (not distributed)
+cool_tower.fbx

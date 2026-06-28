@@ -1,0 +1,59 @@
+{
+  "name": "fbx-viewer",
+  "displayName": "FBX Viewer",
+  "description": "Preview FBX 3D models directly in VS Code",
+  "version": "0.0.1",
+  "publisher": "local",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Visualization",
+    "Other"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "customEditors": [
+      {
+        "viewType": "fbxViewer.preview",
+        "displayName": "FBX Viewer",
+        "selector": [
+          {
+            "filenamePattern": "*.fbx"
+          },
+          {
+            "filenamePattern": "*.glb"
+          },
+          {
+            "filenamePattern": "*.gltf"
+          },
+          {
+            "filenamePattern": "*.obj"
+          },
+          {
+            "filenamePattern": "*.stl"
+          },
+          {
+            "filenamePattern": "*.ply"
+          }
+        ],
+        "priority": "default"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run build",
+    "build": "node build.js --production",
+    "watch": "node build.js --watch",
+    "compile": "node build.js"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/three": "^0.160.0",
+    "@types/vscode": "^1.80.0",
+    "esbuild": "^0.20.0",
+    "three": "^0.160.0",
+    "typescript": "^5.3.0"
+  }
+}

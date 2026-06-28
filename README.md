@@ -4,6 +4,8 @@ Preview 3D models directly inside VS Code. Click a supported model file in the
 Explorer and it opens in an interactive 3D viewer powered by
 [three.js](https://threejs.org/).
 
+![FBX Viewer preview](images/preview.png)
+
 ## Supported formats
 
 `.fbx` · `.glb` · `.gltf` · `.obj` (with sibling `.mtl`) · `.stl` · `.ply`
